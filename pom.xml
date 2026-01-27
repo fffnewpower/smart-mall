@@ -16,6 +16,11 @@
     <version>0.0.1-SNAPSHOT</version>
     <name>smart-mall</name>
     <description>smart-mall</description>
+    <modules>
+        <module>smart-mall-pojo</module>
+        <module>smart-mall-common</module>
+        <module>smart-mall-server</module>
+    </modules>
     <packaging>pom</packaging>
     <url/>
     <licenses>
